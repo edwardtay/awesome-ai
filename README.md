@@ -687,7 +687,7 @@ Anthropic's open standard (donated to Linux Foundation AAIF) for connecting AI m
 
 | Tool | Stars | Description |
 |------|-------|-------------|
-| [Firecrawl](https://firecrawl.link/PzR7fd7) | - | Scrapes, crawls, and extracts structured data into LLM-ready formats. |
+| [Firecrawl](https://firecrawl.link/PzR7fd7) | - | Scrapes, crawls, and extracts structured data into LLM-ready formats; [Firecrawl Alexandria](https://alexandria.firecrawl.dev/what-is-alexandria?utm_source=awesome-ai&utm_medium=integration) adds people, company, and research paper data through the Firecrawl API, MCP server, or CLI. |
 | [Crawl4AI](https://github.com/unclecode/crawl4ai) | 88k | AI-ready web crawler generating clean Markdown with local LLM support. |
 | [Spider](https://spider.cloud/) | - | Fast web scraping designed for AI with structured data extraction. |
 | [Jina Reader](https://jina.ai/reader/) | - | Converts any URL into LLM-friendly text. |
