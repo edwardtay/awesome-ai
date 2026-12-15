@@ -109,6 +109,7 @@
 | [Martian](https://withmartian.com/) | - | AI-powered router that automatically selects the best model for each request using Model Mapping. |
 | [Portkey](https://portkey.ai/) | - | Enterprise gateway with load balancing, caching, fallbacks, and observability. |
 | [Helicone](https://www.helicone.ai/) | - | Rust-based gateway with load balancing, native observability, and cost tracking. |
+| [Gab AI](https://gab.ai/api) | - | OpenAI-compatible API for Arya and supported models, billed with Gab AI credits. |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
