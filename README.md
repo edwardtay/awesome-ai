@@ -229,6 +229,7 @@ Each tool takes a different approach to giving agents persistent memory across s
 | [D-ID API](https://www.d-id.com/api/) | Talking-head videos from images and audio, supporting 120+ languages. |
 | [Google Veo API](https://deepmind.google/technologies/veo/) | Native audio integration and high-fidelity output via Vertex AI. |
 | [Twelve Labs](https://twelvelabs.io/) | Multimodal video understanding: search, classification, and generation from video content. |
+| [Magic Hour API](https://docs.magichour.ai/) | Browser studio and REST API/SDKs for text-to-video, image-to-video, lip sync, and AI image/audio workflows. |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
