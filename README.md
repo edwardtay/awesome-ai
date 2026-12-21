@@ -659,6 +659,7 @@ Anthropic's open standard (donated to Linux Foundation AAIF) for connecting AI m
 |------|-------------|
 | [ChatGPT Desktop](https://openai.com/chatgpt/desktop/) | Native desktop app with system-wide access via global shortcuts. |
 | [Claude Desktop](https://claude.ai/download) | MCP-based extensions and local tool integration. |
+| [Nexior](https://github.com/AceDataCloud/Nexior) | MIT-licensed desktop AI workspace for organizing image and video projects, with self-hosting options and metered generation. |
 | [Orkas](https://github.com/Orkas-AI/Orkas) | MIT-licensed, local-first desktop AI workforce where a Commander coordinates specialist agents through one chat. |
 | [Poe](https://poe.com/) | Multi-model platform accessing GPT-4, Claude, Gemini, Llama, and custom bots in one interface. |
 | [Perplexity](https://www.perplexity.ai/) | AI search engine as web app and browser extension providing cited answers. |
