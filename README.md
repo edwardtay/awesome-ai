@@ -223,6 +223,7 @@ Each tool takes a different approach to giving agents persistent memory across s
 | [Pika API](https://pika.art/) | PikaSwaps, Pikaffects, and fast rendering optimized for social media. |
 | [Luma AI (Dream Machine)](https://lumalabs.ai/) | 4K HDR video with Ray3 engine and superior physics simulation. |
 | [Kling AI](https://klingai.com/) | Up to 2-minute videos at 1080p with simultaneous audio-visual generation. |
+| [Nanhai Data Port](https://aaronalphax.com/) | Enterprise contract gateway for Chinese AI models (Wan video/image, Xing text live; DeepSeek on request) — one key, per-call ledger, no silent substitution. |
 | [OpenAI Sora](https://openai.com/sora) | Cinematic-quality videos with realistic physics. |
 | [Synthesia API](https://www.synthesia.io/) | 230+ AI avatars, 140+ languages, and Express-2 engine for enterprise video. |
 | [HeyGen API](https://www.heygen.com/) | Realistic language dubbing with voice cloning and lip-sync. |
