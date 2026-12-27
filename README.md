@@ -109,6 +109,7 @@
 | [Martian](https://withmartian.com/) | - | AI-powered router that automatically selects the best model for each request using Model Mapping. |
 | [Portkey](https://portkey.ai/) | - | Enterprise gateway with load balancing, caching, fallbacks, and observability. |
 | [Helicone](https://www.helicone.ai/) | - | Rust-based gateway with load balancing, native observability, and cost tracking. |
+| [Teapot Router](https://teapotrouter.com/) | - | Hosted relay that puts GPT and Claude family models behind one key with both OpenAI- and Anthropic-compatible endpoints, built for coding agents (Claude Code, Codex CLI) with public per-request cost records. |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
