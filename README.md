@@ -47,6 +47,7 @@
 | [xAI Grok API](https://x.ai/) | Grok models with competitive pricing, image generation, and video generation. |
 | [Inflection AI](https://inflection.ai/) | Creators of Pi, focused on empathetic and helpful interactions via enterprise API. |
 | [Reka AI](https://www.reka.ai/) | Multimodal models spanning text, images, and video understanding. |
+| [MartLLM](https://martllm.com/) | Marketplace of third-party model sellers behind one OpenAI-compatible API; 387 models with live routed prices and no monthly minimum. |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
