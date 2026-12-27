@@ -109,6 +109,7 @@
 | [Martian](https://withmartian.com/) | - | AI-powered router that automatically selects the best model for each request using Model Mapping. |
 | [Portkey](https://portkey.ai/) | - | Enterprise gateway with load balancing, caching, fallbacks, and observability. |
 | [Helicone](https://www.helicone.ai/) | - | Rust-based gateway with load balancing, native observability, and cost tracking. |
+| [CoderPlan](https://coderplan.ai/) | - | Relay covering 51 Claude and GPT family models with cache-optimized usage pricing for coding agents; credits at a fixed 1 CNY = 1 USD. |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
