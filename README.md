@@ -617,6 +617,7 @@ Anthropic's open standard (donated to Linux Foundation AAIF) for connecting AI m
 | [Meta Llama Multimodal](https://ai.meta.com/llama/) | Vision capabilities via various inference providers. |
 | [Twelve Labs](https://twelvelabs.io/) | Video understanding: search, classification, and generation from video. |
 | [Roboflow](https://roboflow.com/) | Computer vision APIs for training, deploying, and managing detection and segmentation models. |
+| [CLōD](https://clod.io) | Multimodal AI API with one OpenAI-compatible key for video, image, audio, and LLMs, with fail-safe routing, zero data retention, and per-key spend limits. |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
