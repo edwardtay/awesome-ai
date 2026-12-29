@@ -497,6 +497,7 @@ AA Search Index scores come from [Artificial Analysis](https://artificialanalysi
 | [Windmill](https://www.windmill.dev/) | Workflow engine for internal tools, background jobs, and AI pipelines. |
 | [Hatchet](https://hatchet.run/) | Distributed task queue for reliable background jobs and AI agent workflows. |
 | [Relay.app](https://www.relay.app/) | Human-in-the-loop automation combining AI steps with human approval. |
+| [LazyMind](https://github.com/LazyAGI/LazyMind) | Self-hosted AI Skill Runtime for knowledge work with reusable skills, visible workflow steps, review checkpoints, and editable artifacts. |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
